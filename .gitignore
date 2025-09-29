@@ -1,0 +1,10 @@
+Binaries/
+Build/
+Intermediate/
+Saved/
+DerivedDataCache/
+.vs/
+.github/
+PixelStreaming.sln
+Server/
+.vsconfig
