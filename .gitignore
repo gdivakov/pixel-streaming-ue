@@ -8,3 +8,5 @@ DerivedDataCache/
 PixelStreaming.sln
 Server/
 .vsconfig
+Packaged/
+Samples/
