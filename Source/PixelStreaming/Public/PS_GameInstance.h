@@ -18,4 +18,15 @@ public:
 	TSharedPtr<IWebSocket> WebSocket;
 
 	virtual void Shutdown() override;
+
+protected:
+	UPROPERTY(EditAnywhere, BlueprintReadWrite)
+	FString SocketUrl = TEXT("ws://localhost:8080");
+
+private:
+	FTimerHandle ReconnectTimer;
+	int32 RetryDelaySeconds = 15;
+
+	void ConnectWebSocket();
+	void ScheduleReconnect();
 };
