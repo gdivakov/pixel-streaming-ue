@@ -6,6 +6,7 @@
 
 void APS_PlayerController::BeginPlay()
 {
+	Super::BeginPlay();
 }
 
 void APS_PlayerController::TranscriptFromWav()

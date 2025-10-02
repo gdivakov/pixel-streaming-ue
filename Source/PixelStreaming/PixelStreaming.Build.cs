@@ -13,6 +13,7 @@ public class PixelStreaming : ModuleRules
             "CoreUObject",
             "Engine",
             "InputCore",
+            "EnhancedInput",
             //"EnhancedInput",
             //"AIModule",
             //"StateTreeModule",
